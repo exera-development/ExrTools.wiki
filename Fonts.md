@@ -6,5 +6,5 @@
   .
   .
   let label = UILabel()
-  label.font = Fonts.Bold()
+  label.font = Font.Bold()
 ```
