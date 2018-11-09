@@ -4,17 +4,17 @@ The features list is continuously changing.
 # Features
 
 - Fonts
-	- MavenPro
+	- MavenPro (0.0.4)
 - Extensions
 	- UIColor extension
-		- init(_ hex:String)
-		- init(rgbValue:UInt32, alpha:Double = 1.0)
+		- init(_ hex:String) (0.0.4)
+		- init(rgbValue:UInt32, alpha:Double = 1.0) (0.0.4)
 	- String extension
-		- decodeToBase64()
-		- encodeFromBase64()
+		- decodeToBase64() (0.0.4)
+		- encodeFromBase64() (0.0.4)
 	- UIView extension
-		- getTop()
-		- dropShadow(scale: Bool = true)
+		- getTop() (0.0.4)
+		- dropShadow(scale: Bool = true) (0.0.4)
 - Custom Views
-	- ExrCheckBox
-	- ExrUIViewController
+	- ExrCheckBox (0.0.4)
+	- ExrUIViewController (0.0.4)
